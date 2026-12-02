@@ -8,8 +8,8 @@ pdfjsLib.GlobalWorkerOptions.workerSrc =
 
 // Application settings
 const SETTINGS = {
-    labelWidth: 80,
-    labelHeight: 180,
+    labelWidth: 100,
+    labelHeight: 200,
     renderScale: 3
 };
 
@@ -228,14 +228,14 @@ async function processPdf(file) {
         const originalName = file.name.replace(/\.pdf$/i, "");
 
         generatedFileName =
-            originalName + "_80x180mm.pdf";
+            originalName + "_100x200mm.pdf";
 
         // Show result
         progressSection.classList.add("hidden");
         resultSection.classList.remove("hidden");
 
         resultMessage.textContent =
-            `${pdf.numPages} page(s) successfully resized to 80 × 180 mm.`;
+            `${pdf.numPages} page(s) successfully resized to 100 × 200 mm.`;
 
         downloadPdf();
 
